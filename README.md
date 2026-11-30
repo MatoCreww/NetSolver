@@ -6,7 +6,7 @@ NetSolver is an academic project focused on operations research, mathematical op
 
 ## Technologies
 - Python
-- -Pyomo
+- Pyomo
 - HiGHS
 - NetworkX
 - Pandas
