@@ -1,0 +1,6 @@
+pyomo
+highspy
+networkx
+pandas
+matplotlib
+ipykernel
